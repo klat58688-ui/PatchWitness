@@ -99,8 +99,11 @@ const css = [
 ].join('\n')
 const icon =
   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#3154ef"/><path d="M6 10h10q5 0 5 5v18M33 10h-6m4 1v7q0 7-7 7H9" stroke="white" stroke-width="5.8" fill="none"/><circle cx="9" cy="25" r="4.5" fill="#ffdd57"/></svg>'
+// Keep source, predictions and live results out of automatic page translation.
+// Some translators replace text nodes that React still needs for the next step.
 const html = `<!doctype html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en" translate="no" class="notranslate"><head><meta charset="utf-8">
+<meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#f9f9f5">
@@ -111,7 +114,7 @@ const html = `<!doctype html>
 <meta property="og:description" content="A live code interview with local replay, voluntary signing-key evidence and no candidate score.">
 ${site ? '<meta property="og:image" content="' + site.replace(/\/?$/, '/') + 'cover.png">' : ''}
 <link rel="icon" href="data:image/svg+xml,${encodeURIComponent(icon)}"><style>${css}</style>
-</head><body><div id="root"></div><noscript>Enable JavaScript to run the local work sample.</noscript><script>${js}</script></body></html>`
+</head><body translate="no" class="notranslate"><div id="root" translate="no" class="notranslate"></div><noscript>Enable JavaScript to run the local work sample.</noscript><script>${js}</script></body></html>`
 mkdirSync('dist', { recursive: true })
 writeFileSync('dist/index.html', html)
 writeFileSync('dist/.nojekyll', '')
