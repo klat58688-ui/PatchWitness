@@ -1,0 +1,4439 @@
+[
+  {
+    "task": "JavaScript/0",
+    "seeds": [
+      [
+        [
+          1,
+          2,
+          3.9,
+          4,
+          5,
+          2.2
+        ],
+        0.05
+      ],
+      [
+        [
+          1,
+          2,
+          3.9,
+          4,
+          5,
+          2.2
+        ],
+        0.3
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          2,
+          3.9,
+          4,
+          5,
+          2.2
+        ],
+        0.05
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": true
+        },
+        "after": {
+          "ok": true,
+          "value": false
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/3",
+    "seeds": [
+      [
+        [
+          1,
+          2,
+          -3,
+          1,
+          2,
+          -3
+        ]
+      ],
+      [
+        []
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          2,
+          -3,
+          1,
+          2,
+          -3
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": true
+        },
+        "after": {
+          "ok": true,
+          "value": true
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/5",
+    "seeds": [
+      [
+        [
+          5,
+          6,
+          3,
+          2
+        ],
+        8
+      ],
+      [
+        [],
+        7
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          6,
+          3,
+          2
+        ],
+        8
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            6,
+            8,
+            3,
+            8,
+            2,
+            8
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            6,
+            8,
+            3,
+            8,
+            2
+          ]
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/7",
+    "seeds": [
+      [
+        [
+          "xxx",
+          "asd",
+          "xxy",
+          "john doe",
+          "xxxAAA",
+          "xxx"
+        ],
+        "xxx"
+      ],
+      [
+        [],
+        "john"
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          "asd",
+          "xxy",
+          "john doe",
+          "xxxAAA",
+          "xxx"
+        ],
+        "xxx"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            "xxx"
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            "xxxAAA",
+            "xxx"
+          ]
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/8",
+    "seeds": [
+      [
+        []
+      ],
+      [
+        [
+          100,
+          0
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          0
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            0,
+            0
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/14",
+    "seeds": [
+      [
+        "asdfgh"
+      ],
+      [
+        ""
+      ]
+    ],
+    "probe": {
+      "input": [
+        "ASDFGH"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            "A",
+            "AS",
+            "ASD",
+            "ASDF",
+            "ASDFG"
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            "A",
+            "AS",
+            "ASD",
+            "ASDF",
+            "ASDFG",
+            "ASDFGH"
+          ]
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/16",
+    "seeds": [
+      [
+        "aaaaAAAAaaaa"
+      ],
+      [
+        ""
+      ]
+    ],
+    "probe": {
+      "input": [
+        "AAAAAAAAAAAA"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 1
+        },
+        "after": {
+          "ok": true,
+          "value": 1
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/17",
+    "seeds": [
+      [
+        "o o o o"
+      ],
+      [
+        ""
+      ]
+    ],
+    "probe": {
+      "input": [
+        "o o o o "
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            4,
+            4,
+            4,
+            4
+          ]
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/18",
+    "seeds": [
+      [
+        "xyxyxyx",
+        "x"
+      ],
+      [
+        "",
+        "x"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "XYXYXYX",
+        "x"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 0
+        },
+        "after": {
+          "ok": true,
+          "value": 0
+        }
+      },
+      "alternative": {
+        "original": "string.slice(i, i+substring.length) == substring",
+        "replacement": "string.slice(i, i+substring.length) <= substring",
+        "value": 7,
+        "index": 2
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/19",
+    "seeds": [
+      [
+        "five zero four seven nine eight"
+      ],
+      [
+        ""
+      ]
+    ],
+    "probe": {
+      "input": [
+        "FIVE ZERO FOUR SEVEN NINE EIGHT"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": "FIVE ZERO FOUR SEVEN NINE EIGHT"
+        },
+        "after": {
+          "ok": true,
+          "value": "FIVE ZERO FOUR SEVEN NINE EIGHT"
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/22",
+    "seeds": [
+      [
+        [
+          4,
+          {},
+          [],
+          23.2,
+          9,
+          "adasd"
+        ]
+      ],
+      [
+        []
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          {},
+          [],
+          23.2,
+          9,
+          "adasd"
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            {},
+            [],
+            23.2,
+            9,
+            "adasd"
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            9
+          ]
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/27",
+    "seeds": [
+      [
+        "Hello!"
+      ],
+      [
+        ""
+      ]
+    ],
+    "probe": {
+      "input": [
+        "HELLO!"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": "HELLO!"
+        },
+        "after": {
+          "ok": true,
+          "value": "hello!"
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/28",
+    "seeds": [
+      [
+        [
+          "x",
+          "y",
+          "z"
+        ]
+      ],
+      [
+        []
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          "y",
+          "z"
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": "y z"
+        },
+        "after": {
+          "ok": true,
+          "value": "yz"
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/29",
+    "seeds": [
+      [
+        [
+          "xxx",
+          "asd",
+          "xxy",
+          "john doe",
+          "xxxAAA",
+          "xxx"
+        ],
+        "xxx"
+      ],
+      [
+        [],
+        "john"
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          "asd",
+          "xxy",
+          "john doe",
+          "xxxAAA",
+          "xxx"
+        ],
+        "xxx"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            "xxx"
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            "xxxAAA",
+            "xxx"
+          ]
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/30",
+    "seeds": [
+      [
+        [
+          -1,
+          -2,
+          4,
+          5,
+          6
+        ]
+      ],
+      [
+        []
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          -2,
+          4,
+          5,
+          6
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            -2
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            4,
+            5,
+            6
+          ]
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/31",
+    "seeds": [
+      [
+        101
+      ],
+      [
+        6
+      ]
+    ],
+    "probe": {
+      "input": [
+        102
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": false
+        },
+        "after": {
+          "ok": true,
+          "value": false
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/36",
+    "seeds": [
+      [
+        78
+      ],
+      [
+        50
+      ]
+    ],
+    "probe": {
+      "input": [
+        79
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 0
+        },
+        "after": {
+          "ok": true,
+          "value": 3
+        }
+      },
+      "alternative": {
+        "original": "i % 13",
+        "replacement": "i / 13",
+        "value": 2,
+        "index": 8
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/37",
+    "seeds": [
+      [
+        [
+          5,
+          3,
+          -5,
+          2,
+          -3,
+          3,
+          9,
+          0,
+          123,
+          1,
+          -10
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          3,
+          -5,
+          2,
+          -3,
+          3,
+          9,
+          0,
+          123,
+          1,
+          -10
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            3,
+            -5,
+            2,
+            0,
+            3,
+            2,
+            0,
+            3,
+            1,
+            123
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            0,
+            -5,
+            1,
+            -3,
+            2,
+            9,
+            3,
+            123,
+            3,
+            -10
+          ]
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/39",
+    "seeds": [
+      [
+        4
+      ],
+      [
+        1
+      ]
+    ],
+    "probe": {
+      "input": [
+        5
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 13
+        },
+        "after": {
+          "ok": true,
+          "value": 89
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/40",
+    "seeds": [
+      [
+        [
+          1,
+          3,
+          -2,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          3,
+          5,
+          0
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          3,
+          -2,
+          1
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": false
+        },
+        "after": {
+          "ok": true,
+          "value": false
+        }
+      },
+      "alternative": {
+        "original": "l[i] + l[j] + l[k]",
+        "replacement": "l[i] + l[j] - l[k]",
+        "value": true,
+        "index": 3
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/42",
+    "seeds": [
+      [
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      [
+        []
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          2,
+          1
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            4,
+            3
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            3,
+            2
+          ]
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/43",
+    "seeds": [
+      [
+        [
+          1,
+          3,
+          5,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          3,
+          -2,
+          1
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          3,
+          5,
+          0
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": true
+        },
+        "after": {
+          "ok": true,
+          "value": false
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/48",
+    "seeds": [
+      [
+        "aba"
+      ],
+      [
+        ""
+      ]
+    ],
+    "probe": {
+      "input": [
+        "ABA"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": false
+        },
+        "after": {
+          "ok": true,
+          "value": true
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/51",
+    "seeds": [
+      [
+        "ybcd"
+      ],
+      [
+        ""
+      ]
+    ],
+    "probe": {
+      "input": [
+        "YBCD"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": "BCD"
+        },
+        "after": {
+          "ok": true,
+          "value": "YBCD"
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/54",
+    "seeds": [
+      [
+        "eabcdzzzz",
+        "dddzzzzzzzddeddabc"
+      ],
+      [
+        "eabcd",
+        "dddddddabc"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "abcdzzzz",
+        "dddzzzzzzzddeddabc"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": false
+        },
+        "after": {
+          "ok": true,
+          "value": false
+        }
+      },
+      "alternative": {
+        "original": "JSON.stringify([...new Set(s0)].sort()) === JSON.stringify([...new Set(s1)].sort())",
+        "replacement": "JSON.stringify([...new Set(s0)].sort()) >= JSON.stringify([...new Set(s1)].sort())",
+        "value": true,
+        "index": 0
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/55",
+    "seeds": [
+      [
+        10
+      ],
+      [
+        1
+      ]
+    ],
+    "probe": {
+      "input": [
+        11
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 144
+        },
+        "after": {
+          "ok": true,
+          "value": 89
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/56",
+    "seeds": [
+      [
+        "<>"
+      ],
+      [
+        "<<<><>>>>"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "<> "
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": false
+        },
+        "after": {
+          "ok": true,
+          "value": false
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/58",
+    "seeds": [
+      [
+        [
+          1,
+          4,
+          3,
+          34,
+          653,
+          2,
+          5
+        ],
+        [
+          5,
+          7,
+          1,
+          5,
+          9,
+          653,
+          121
+        ]
+      ],
+      [
+        [
+          4,
+          3,
+          2,
+          8
+        ],
+        []
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          4,
+          3,
+          34,
+          653,
+          2,
+          5
+        ],
+        [
+          5,
+          7,
+          1,
+          5,
+          9,
+          653,
+          121
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            2,
+            3,
+            34,
+            4,
+            5,
+            653
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            5,
+            653
+          ]
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/61",
+    "seeds": [
+      [
+        "((()())))"
+      ],
+      [
+        "()"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "((()()))) "
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": true
+        },
+        "after": {
+          "ok": true,
+          "value": false
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/64",
+    "seeds": [
+      [
+        "bye"
+      ],
+      [
+        "abcde"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "BYE"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 2
+        },
+        "after": {
+          "ok": true,
+          "value": 1
+        }
+      },
+      "alternative": {
+        "original": "s.at(-1) == 'Y'",
+        "replacement": "s.at(-1) <= 'Y'",
+        "value": 2,
+        "index": 6
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/66",
+    "seeds": [
+      [
+        "abAB"
+      ],
+      [
+        ""
+      ]
+    ],
+    "probe": {
+      "input": [
+        " "
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 0
+        },
+        "after": {
+          "ok": true,
+          "value": 0
+        }
+      },
+      "alternative": {
+        "original": "ord_char > 64",
+        "replacement": "ord_char !== 64",
+        "value": 32,
+        "index": 8
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/68",
+    "seeds": [
+      [
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      [
+        []
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          2,
+          3
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            0,
+            2
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            2,
+            0
+          ]
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/69",
+    "seeds": [
+      [
+        [
+          3,
+          3
+        ]
+      ],
+      [
+        [
+          5,
+          5,
+          5,
+          5,
+          1
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 3
+        },
+        "after": {
+          "ok": true,
+          "value": 3
+        }
+      },
+      "alternative": {
+        "original": "Math.max(...lst) + 1",
+        "replacement": "Math.max(...lst) - 1",
+        "value": -1,
+        "index": 0
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/70",
+    "seeds": [
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      [
+        [
+          5,
+          5,
+          5,
+          5
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            4,
+            2,
+            3
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            2,
+            4,
+            3
+          ]
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/71",
+    "seeds": [
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        1,
+        2,
+        10
+      ]
+    ],
+    "probe": {
+      "input": [
+        4,
+        4,
+        5
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": "91.78"
+        },
+        "after": {
+          "ok": true,
+          "value": "7.81"
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/72",
+    "seeds": [
+      [
+        [
+          3,
+          2,
+          3
+        ],
+        9
+      ],
+      [
+        [
+          3
+        ],
+        5
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          2,
+          3
+        ],
+        9
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": true
+        },
+        "after": {
+          "ok": true,
+          "value": false
+        }
+      },
+      "alternative": {
+        "original": "q[i] != q[j]",
+        "replacement": "q[i] > q[j]",
+        "value": true,
+        "index": 1
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/73",
+    "seeds": [
+      [
+        [
+          1,
+          2,
+          3,
+          4,
+          3,
+          2,
+          2
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          5,
+          4,
+          7,
+          9,
+          6
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          2,
+          3,
+          4,
+          3,
+          2,
+          2
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 3
+        },
+        "after": {
+          "ok": true,
+          "value": 2
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/74",
+    "seeds": [
+      [
+        [
+          "hi",
+          "admin"
+        ],
+        [
+          "hi",
+          "hi"
+        ]
+      ],
+      [
+        [],
+        []
+      ]
+    ],
+    "probe": {
+      "input": [
+        [],
+        [
+          "hi",
+          "hi"
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            "hi",
+            "hi"
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": []
+        }
+      },
+      "alternative": {
+        "original": "prev + item.length",
+        "replacement": "prev - item.length",
+        "value": [
+          "hi",
+          "hi"
+        ],
+        "index": 1
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/75",
+    "seeds": [
+      [
+        30
+      ],
+      [
+        5
+      ]
+    ],
+    "probe": {
+      "input": [
+        31
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": false
+        },
+        "after": {
+          "ok": true,
+          "value": false
+        }
+      },
+      "alternative": {
+        "original": "i*j*k == a",
+        "replacement": "i*j*k <= a",
+        "value": true,
+        "index": 6
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/76",
+    "seeds": [
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "probe": {
+      "input": [
+        2,
+        4
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": false
+        },
+        "after": {
+          "ok": true,
+          "value": false
+        }
+      },
+      "alternative": {
+        "original": "power == x",
+        "replacement": "power >= x",
+        "value": true,
+        "index": 8
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/77",
+    "seeds": [
+      [
+        64
+      ],
+      [
+        1
+      ]
+    ],
+    "probe": {
+      "input": [
+        63
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": false
+        },
+        "after": {
+          "ok": true,
+          "value": false
+        }
+      },
+      "alternative": {
+        "original": "Math.pow(Math.round(Math.pow(a, 1.0 / 3.0)), 3) == a",
+        "replacement": "Math.pow(Math.round(Math.pow(a, 1.0 / 3.0)), 3) >= a",
+        "value": true,
+        "index": 1
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/80",
+    "seeds": [
+      [
+        "aabb"
+      ],
+      [
+        "a"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "abb"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": true
+        },
+        "after": {
+          "ok": true,
+          "value": false
+        }
+      },
+      "alternative": {
+        "original": "s[i] == s[i+1] || s[i+1] == s[i+2] || s[i] == s[i+2]",
+        "replacement": "s[i] == s[i+1] || s[i+1] == s[i+2] && s[i] == s[i+2]",
+        "value": true,
+        "index": 0
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/81",
+    "seeds": [
+      [
+        [
+          0
+        ]
+      ],
+      [
+        [
+          4,
+          3,
+          1.7,
+          2,
+          3.5
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        []
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": []
+        },
+        "after": {
+          "ok": true,
+          "value": []
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/82",
+    "seeds": [
+      [
+        "orange"
+      ],
+      [
+        "Hello"
+      ]
+    ],
+    "probe": {
+      "input": [
+        ""
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": false
+        },
+        "after": {
+          "ok": true,
+          "value": false
+        }
+      },
+      "alternative": {
+        "original": "len == 1 || len == 0",
+        "replacement": "len == 1 && len == 0",
+        "value": true,
+        "index": 0
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/83",
+    "seeds": [
+      [
+        3
+      ],
+      [
+        1
+      ]
+    ],
+    "probe": {
+      "input": [
+        0
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 18
+        },
+        "after": {
+          "ok": true,
+          "value": 18
+        }
+      },
+      "alternative": {
+        "original": "n == 1",
+        "replacement": "n <= 1",
+        "value": 1,
+        "index": 3
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/84",
+    "seeds": [
+      [
+        150
+      ],
+      [
+        1000
+      ]
+    ],
+    "probe": {
+      "input": [
+        151
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": "1"
+        },
+        "after": {
+          "ok": true,
+          "value": "111"
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/85",
+    "seeds": [
+      [
+        [
+          4,
+          5,
+          6,
+          7,
+          2,
+          122
+        ]
+      ],
+      [
+        [
+          4,
+          88
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          5,
+          6,
+          7,
+          2,
+          122
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 130
+        },
+        "after": {
+          "ok": true,
+          "value": 8
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/86",
+    "seeds": [
+      [
+        "Hello World!!!"
+      ],
+      [
+        "Hi"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "HELLO WORLD!!!"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": "EHLLO!!!DLORW"
+        },
+        "after": {
+          "ok": true,
+          "value": "EHLLO !!!DLORW"
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/87",
+    "seeds": [
+      [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            1,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            1
+          ]
+        ],
+        1
+      ],
+      [
+        [],
+        1
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            1,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            1
+          ]
+        ],
+        2
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            0,
+            1,
+            2
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "alternative": {
+        "original": "lst[i][j] == x",
+        "replacement": "lst[i][j] <= x",
+        "value": [
+          1,
+          0,
+          4,
+          1,
+          0,
+          5,
+          1,
+          0
+        ],
+        "index": 2
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/88",
+    "seeds": [
+      [
+        [
+          2,
+          4,
+          3,
+          0,
+          1,
+          5
+        ]
+      ],
+      [
+        []
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          2,
+          4,
+          3,
+          0,
+          1,
+          5,
+          2
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            2,
+            4,
+            3,
+            0,
+            1,
+            5,
+            2
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            5,
+            4,
+            3,
+            2,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      "alternative": {
+        "original": "tot % 2 == 1",
+        "replacement": "tot % 2 <= 1",
+        "value": [
+          2,
+          2,
+          4,
+          3,
+          0,
+          1,
+          5
+        ],
+        "index": 9
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/89",
+    "seeds": [
+      [
+        "faewfawefaewg"
+      ],
+      [
+        "hi"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "FAEWFAWEFAEWG"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": "JEI[JE[IJEI[K"
+        },
+        "after": {
+          "ok": true,
+          "value": "JEI[JE[IJEI[K"
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/90",
+    "seeds": [
+      [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      [
+        []
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          1
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 1
+        },
+        "after": {
+          "ok": true,
+          "value": 2
+        }
+      },
+      "alternative": {
+        "original": "arr[pt]>smallest",
+        "replacement": "arr[pt]>=smallest",
+        "value": 1,
+        "index": 3
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/91",
+    "seeds": [
+      [
+        "I love It !"
+      ],
+      [
+        "Hello world"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "i love it !"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 0
+        },
+        "after": {
+          "ok": true,
+          "value": 0
+        }
+      },
+      "alternative": {
+        "original": "S[0] == 'I' && S[1] == ' '",
+        "replacement": "S[0] == 'I' || S[1] == ' '",
+        "value": 1,
+        "index": 0
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/92",
+    "seeds": [
+      [
+        2,
+        3,
+        1
+      ],
+      [
+        2.5,
+        2,
+        3
+      ]
+    ],
+    "probe": {
+      "input": [
+        3,
+        3,
+        1
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": false
+        },
+        "after": {
+          "ok": true,
+          "value": false
+        }
+      },
+      "alternative": {
+        "original": "x + z === y",
+        "replacement": "x + z >= y",
+        "value": true,
+        "index": 2
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/94",
+    "seeds": [
+      [
+        [
+          0,
+          3,
+          2,
+          1,
+          3,
+          5,
+          7,
+          4,
+          5,
+          5,
+          5,
+          2,
+          181,
+          32,
+          4,
+          32,
+          3,
+          2,
+          32,
+          324,
+          4,
+          3
+        ]
+      ],
+      [
+        [
+          0,
+          81,
+          12,
+          3,
+          1,
+          21
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          3,
+          2,
+          1,
+          3,
+          5,
+          7,
+          4,
+          5,
+          5,
+          5,
+          2,
+          181,
+          32,
+          4,
+          32,
+          3,
+          2,
+          32,
+          324,
+          4,
+          3
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 3
+        },
+        "after": {
+          "ok": true,
+          "value": 10
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/95",
+    "seeds": [
+      [
+        {
+          "p": "pineapple",
+          "A": "banana",
+          "B": "banana"
+        }
+      ],
+      [
+        {
+          "p": "pineapple",
+          "b": "banana"
+        }
+      ]
+    ],
+    "probe": {
+      "input": [
+        {
+          "A": "banana",
+          "B": "banana"
+        }
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": true
+        },
+        "after": {
+          "ok": true,
+          "value": true
+        }
+      },
+      "alternative": {
+        "original": "key[i].charCodeAt() < 65",
+        "replacement": "key[i].charCodeAt() <= 65",
+        "value": false,
+        "index": 1
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/96",
+    "seeds": [
+      [
+        5
+      ],
+      [
+        0
+      ]
+    ],
+    "probe": {
+      "input": [
+        6
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            2,
+            3,
+            5
+          ]
+        }
+      },
+      "alternative": {
+        "original": "i % j == 0",
+        "replacement": "i % j >= 0",
+        "value": [
+          2,
+          3
+        ],
+        "index": 1
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/97",
+    "seeds": [
+      [
+        148,
+        412
+      ],
+      [
+        2020,
+        1851
+      ]
+    ],
+    "probe": {
+      "input": [
+        149,
+        412
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 1104984
+        },
+        "after": {
+          "ok": true,
+          "value": 18
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/98",
+    "seeds": [
+      [
+        "aBCdEf"
+      ],
+      [
+        "abcdefg"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "aBCdEf "
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 2
+        },
+        "after": {
+          "ok": true,
+          "value": 1
+        }
+      },
+      "alternative": {
+        "original": "s[i] == 'A'",
+        "replacement": "s[i] <= 'A'",
+        "value": 2,
+        "index": 6
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/99",
+    "seeds": [
+      [
+        "14.5"
+      ],
+      [
+        "10"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "14.5 "
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 14
+        },
+        "after": {
+          "ok": true,
+          "value": 15
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/102",
+    "seeds": [
+      [
+        13,
+        12
+      ],
+      [
+        12,
+        15
+      ]
+    ],
+    "probe": {
+      "input": [
+        14,
+        12
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 14
+        },
+        "after": {
+          "ok": true,
+          "value": -1
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/103",
+    "seeds": [
+      [
+        964,
+        977
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "probe": {
+      "input": [
+        965,
+        977
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": "0b1111001011"
+        },
+        "after": {
+          "ok": true,
+          "value": "0b1111001011"
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/104",
+    "seeds": [
+      [
+        [
+          15,
+          33,
+          1422,
+          1
+        ]
+      ],
+      [
+        [
+          152,
+          323,
+          1422,
+          10
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          1,
+          1422,
+          33,
+          15
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            0,
+            0,
+            0,
+            1,
+            15,
+            33
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            1,
+            15,
+            33
+          ]
+        }
+      },
+      "alternative": {
+        "original": "p[k] < p[ind]",
+        "replacement": "p[k] !== p[ind]",
+        "value": [
+          15,
+          1,
+          33
+        ],
+        "index": 7
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/106",
+    "seeds": [
+      [
+        5
+      ],
+      [
+        1
+      ]
+    ],
+    "probe": {
+      "input": [
+        6
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            1,
+            2,
+            6,
+            24,
+            120,
+            720
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            1,
+            2,
+            6,
+            24,
+            15,
+            720
+          ]
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/108",
+    "seeds": [
+      [
+        [
+          12,
+          23,
+          34,
+          -45,
+          -56,
+          0
+        ]
+      ],
+      [
+        []
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          23,
+          34,
+          -45,
+          -56,
+          0
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 2
+        },
+        "after": {
+          "ok": true,
+          "value": 4
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/110",
+    "seeds": [
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          3,
+          4
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": "NO"
+        },
+        "after": {
+          "ok": true,
+          "value": "YES"
+        }
+      },
+      "alternative": {
+        "original": "t >= k",
+        "replacement": "t === k",
+        "value": "NO",
+        "index": 0
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/115",
+    "seeds": [
+      [
+        [
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        1
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            1
+          ]
+        ],
+        2
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        1
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 4
+        },
+        "after": {
+          "ok": true,
+          "value": 5
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/116",
+    "seeds": [
+      [
+        [
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      ],
+      [
+        []
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          5,
+          2,
+          3,
+          4
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            2,
+            4,
+            3,
+            5
+          ]
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/117",
+    "seeds": [
+      [
+        "Mary had a little lamb",
+        4
+      ],
+      [
+        "simple white space",
+        2
+      ]
+    ],
+    "probe": {
+      "input": [
+        "MARY HAD A LITTLE LAMB",
+        4
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            "MARY",
+            "LAMB"
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            "LITTLE"
+          ]
+        }
+      },
+      "alternative": {
+        "original": "t[i][j] != 'a'",
+        "replacement": "t[i][j] > 'a'",
+        "value": [],
+        "index": 8
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/120",
+    "seeds": [
+      [
+        [
+          -3,
+          -4,
+          5
+        ],
+        3
+      ],
+      [
+        [
+          4,
+          -4,
+          4
+        ],
+        2
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          -4,
+          5
+        ],
+        3
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            -4,
+            5
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            -4,
+            5
+          ]
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/122",
+    "seeds": [
+      [
+        [
+          1,
+          -2,
+          -3,
+          41,
+          57,
+          76,
+          87,
+          88,
+          99
+        ],
+        3
+      ],
+      [
+        [
+          1
+        ],
+        1
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          -2,
+          -3,
+          41,
+          57,
+          76,
+          87,
+          88,
+          99
+        ],
+        3
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 443
+        },
+        "after": {
+          "ok": true,
+          "value": 36
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/124",
+    "seeds": [
+      [
+        "15-01-2012"
+      ],
+      [
+        "03-11-2000"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "15-01-2012 "
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": true
+        },
+        "after": {
+          "ok": true,
+          "value": false
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/125",
+    "seeds": [
+      [
+        "Hello world,!"
+      ],
+      [
+        "Hello world!"
+      ]
+    ],
+    "probe": {
+      "input": [
+        ""
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 0
+        },
+        "after": {
+          "ok": true,
+          "value": 0
+        }
+      },
+      "alternative": {
+        "original": "t.length > 1",
+        "replacement": "t.length >= 1",
+        "value": [
+          ""
+        ],
+        "index": 0
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/126",
+    "seeds": [
+      [
+        [
+          1,
+          2,
+          2,
+          3,
+          3,
+          4
+        ]
+      ],
+      [
+        [
+          5
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          4,
+          3,
+          3,
+          2,
+          2,
+          1
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": false
+        },
+        "after": {
+          "ok": true,
+          "value": false
+        }
+      },
+      "alternative": {
+        "original": "lst.length == 0",
+        "replacement": "lst.length >= 0",
+        "value": true,
+        "index": 1
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/127",
+    "seeds": [
+      [
+        [
+          -2,
+          2
+        ],
+        [
+          -4,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          1,
+          2
+        ],
+        []
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": "YES"
+        },
+        "after": {
+          "ok": true,
+          "value": "NO"
+        }
+      },
+      "alternative": {
+        "original": "hi - lo",
+        "replacement": "hi + lo",
+        "value": "YES",
+        "index": 0
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/128",
+    "seeds": [
+      [
+        [
+          1,
+          2,
+          2,
+          -4
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          2,
+          2,
+          -4
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": -16
+        },
+        "after": {
+          "ok": true,
+          "value": -8
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/129",
+    "seeds": [
+      [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            7,
+            8,
+            9
+          ]
+        ],
+        3
+      ],
+      [
+        [
+          [
+            5,
+            9,
+            3
+          ],
+          [
+            4,
+            1,
+            6
+          ],
+          [
+            7,
+            8,
+            2
+          ]
+        ],
+        1
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            7,
+            8,
+            9
+          ]
+        ],
+        3
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            1,
+            4,
+            1
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            1,
+            4,
+            1
+          ]
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/130",
+    "seeds": [
+      [
+        3
+      ],
+      [
+        0
+      ]
+    ],
+    "probe": {
+      "input": [
+        -1
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            1,
+            3
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            1,
+            3
+          ]
+        }
+      },
+      "alternative": {
+        "original": "n == 0",
+        "replacement": "n <= 0",
+        "value": [
+          1
+        ],
+        "index": 3
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/131",
+    "seeds": [
+      [
+        98765
+      ],
+      [
+        5
+      ]
+    ],
+    "probe": {
+      "input": [
+        6
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 0
+        },
+        "after": {
+          "ok": true,
+          "value": 0
+        }
+      },
+      "alternative": {
+        "original": "k == 0",
+        "replacement": "k >= 0",
+        "value": 1,
+        "index": 8
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/132",
+    "seeds": [
+      [
+        "[[]]"
+      ],
+      [
+        "[]]]]]]][[[[[]"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "[]]]]]]][[[[[] "
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": false
+        },
+        "after": {
+          "ok": true,
+          "value": true
+        }
+      },
+      "alternative": {
+        "original": "string[i] == '['",
+        "replacement": "string[i] <= '['",
+        "value": false,
+        "index": 2
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/133",
+    "seeds": [
+      [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      [
+        [
+          0
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          2,
+          3
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 10
+        },
+        "after": {
+          "ok": true,
+          "value": 13
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/134",
+    "seeds": [
+      [
+        "apple pi e"
+      ],
+      [
+        "apple"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "APPLE PI E"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": false
+        },
+        "after": {
+          "ok": true,
+          "value": true
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/135",
+    "seeds": [
+      [
+        [
+          1,
+          2,
+          4,
+          3,
+          5
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          2,
+          4,
+          3,
+          5
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 5
+        },
+        "after": {
+          "ok": true,
+          "value": 2
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/136",
+    "seeds": [
+      [
+        [
+          -6,
+          -4,
+          -4,
+          -3,
+          1
+        ]
+      ],
+      [
+        [
+          2,
+          4,
+          1,
+          3,
+          5,
+          7
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          -4,
+          -4,
+          -3,
+          1
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": null
+        },
+        "after": {
+          "ok": true,
+          "value": 1
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/137",
+    "seeds": [
+      [
+        "5,1",
+        "6"
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "probe": {
+      "input": [
+        2,
+        2
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": null
+        },
+        "after": {
+          "ok": true,
+          "value": null
+        }
+      },
+      "alternative": {
+        "original": "aa > bb",
+        "replacement": "aa >= bb",
+        "value": 2,
+        "index": 6
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/138",
+    "seeds": [
+      [
+        10
+      ],
+      [
+        4
+      ]
+    ],
+    "probe": {
+      "input": [
+        8
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": true
+        },
+        "after": {
+          "ok": true,
+          "value": true
+        }
+      },
+      "alternative": {
+        "original": "n >= 8",
+        "replacement": "n > 8",
+        "value": false,
+        "index": 2
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/139",
+    "seeds": [
+      [
+        4
+      ],
+      [
+        1
+      ]
+    ],
+    "probe": {
+      "input": [
+        5
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 0
+        },
+        "after": {
+          "ok": true,
+          "value": 34560
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/140",
+    "seeds": [
+      [
+        "Mudasir Hanif "
+      ],
+      [
+        "Example"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "MUDASIR HANIF "
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": "MUDASIR HANIF "
+        },
+        "after": {
+          "ok": true,
+          "value": "MUDASIR_HANIF_"
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/141",
+    "seeds": [
+      [
+        "s1sdf3.asd"
+      ],
+      [
+        "example.txt"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "example.txt "
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": "Yes"
+        },
+        "after": {
+          "ok": true,
+          "value": "No"
+        }
+      },
+      "alternative": {
+        "original": "t[1] != 'txt'",
+        "replacement": "t[1] < 'txt'",
+        "value": "Yes",
+        "index": 4
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/142",
+    "seeds": [
+      [
+        [
+          -1,
+          -5,
+          2,
+          -1,
+          -5
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          -5,
+          2,
+          -1,
+          -5
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 51
+        },
+        "after": {
+          "ok": true,
+          "value": 51
+        }
+      },
+      "alternative": {
+        "original": "lst[i] * lst[i]",
+        "replacement": "lst[i] / lst[i]",
+        "value": 3,
+        "index": 9
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/143",
+    "seeds": [
+      [
+        "This is a test"
+      ],
+      [
+        "lets go for swimming"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "THIS IS A TEST"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": "IS A"
+        },
+        "after": {
+          "ok": true,
+          "value": "IS"
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/145",
+    "seeds": [
+      [
+        [
+          1,
+          11,
+          -1,
+          -11,
+          -12
+        ]
+      ],
+      [
+        []
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          -12,
+          -11,
+          -1,
+          11,
+          1
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            -1,
+            -11,
+            1,
+            -12,
+            11
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            -1,
+            -11,
+            -12,
+            1,
+            11
+          ]
+        }
+      },
+      "alternative": {
+        "original": "h < 0",
+        "replacement": "h > 0",
+        "value": [
+          -12,
+          -11,
+          -1,
+          1,
+          11
+        ],
+        "index": 3
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/146",
+    "seeds": [
+      [
+        [
+          15,
+          -73,
+          14,
+          -15
+        ]
+      ],
+      [
+        [
+          5,
+          -2,
+          1,
+          -5
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          -73,
+          14,
+          -15
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 0
+        },
+        "after": {
+          "ok": true,
+          "value": 0
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/148",
+    "seeds": [
+      [
+        "Jupiter",
+        "Neptune"
+      ],
+      [
+        "Earth",
+        "Mercury"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "JUPITER",
+        "Neptune"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": []
+        },
+        "after": {
+          "ok": true,
+          "value": []
+        }
+      },
+      "alternative": {
+        "original": "y[i] == planet1",
+        "replacement": "y[i] <= planet1",
+        "value": [
+          "Mars",
+          "Jupiter",
+          "Saturn",
+          "Uranus"
+        ],
+        "index": 2
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/149",
+    "seeds": [
+      [
+        [
+          "school",
+          "AI",
+          "asdf",
+          "b"
+        ]
+      ],
+      [
+        [
+          "aa",
+          "a",
+          "aaa"
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          "AI",
+          "asdf",
+          "b"
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            "AI",
+            "asdf"
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            "AI",
+            "asdf"
+          ]
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/150",
+    "seeds": [
+      [
+        7,
+        34,
+        12
+      ],
+      [
+        15,
+        8,
+        5
+      ]
+    ],
+    "probe": {
+      "input": [
+        8,
+        34,
+        12
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 34
+        },
+        "after": {
+          "ok": true,
+          "value": 12
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/151",
+    "seeds": [
+      [
+        [
+          5,
+          4
+        ]
+      ],
+      [
+        []
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          4
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 4
+        },
+        "after": {
+          "ok": true,
+          "value": 0
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/152",
+    "seeds": [
+      [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          1
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          2,
+          -2
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          1,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          2,
+          -2
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": [
+            -1,
+            1,
+            -2,
+            -3,
+            -2,
+            5
+          ]
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            0,
+            3,
+            1,
+            1,
+            0,
+            3
+          ]
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/154",
+    "seeds": [
+      [
+        "efef",
+        "fee"
+      ],
+      [
+        "xyzw",
+        "xyw"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "EFEF",
+        "fee"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": false
+        },
+        "after": {
+          "ok": true,
+          "value": false
+        }
+      },
+      "alternative": {
+        "original": "a[i + k] != pat[j + k]",
+        "replacement": "a[i + k] > pat[j + k]",
+        "value": true,
+        "index": 2
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/157",
+    "seeds": [
+      [
+        10,
+        6,
+        8
+      ],
+      [
+        3,
+        4,
+        5
+      ]
+    ],
+    "probe": {
+      "input": [
+        11,
+        6,
+        8
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": false
+        },
+        "after": {
+          "ok": true,
+          "value": false
+        }
+      },
+      "alternative": {
+        "original": "a * a == b * b + c * c",
+        "replacement": "a * a >= b * b + c * c",
+        "value": true,
+        "index": 3
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/158",
+    "seeds": [
+      [
+        [
+          "name",
+          "of",
+          "string"
+        ]
+      ],
+      [
+        [
+          "name",
+          "enam",
+          "game"
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          "string",
+          "of",
+          "name"
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": "name"
+        },
+        "after": {
+          "ok": true,
+          "value": "string"
+        }
+      },
+      "alternative": {
+        "original": "p > s",
+        "replacement": "p !== s",
+        "value": "name",
+        "index": 10
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/160",
+    "seeds": [
+      [
+        [
+          "//",
+          "*"
+        ],
+        [
+          7,
+          3,
+          4
+        ]
+      ],
+      [
+        [
+          "**",
+          "*",
+          "+"
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ]
+    ],
+    "probe": {
+      "input": [
+        [
+          "*"
+        ],
+        [
+          7,
+          3,
+          4
+        ]
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": 21
+        },
+        "after": {
+          "ok": true,
+          "value": 21
+        }
+      }
+    },
+    "check": "exact",
+    "contrast": "none"
+  },
+  {
+    "task": "JavaScript/161",
+    "seeds": [
+      [
+        "AsDf"
+      ],
+      [
+        "1234"
+      ]
+    ],
+    "probe": {
+      "input": [
+        "asdf"
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": "fdsa"
+        },
+        "after": {
+          "ok": true,
+          "value": "ASDF"
+        }
+      },
+      "alternative": {
+        "original": "y >= 97",
+        "replacement": "y > 97",
+        "value": "aSDF",
+        "index": 2
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  },
+  {
+    "task": "JavaScript/163",
+    "seeds": [
+      [
+        2,
+        10
+      ],
+      [
+        17,
+        89
+      ]
+    ],
+    "probe": {
+      "input": [
+        1,
+        10
+      ],
+      "reading": {
+        "before": {
+          "ok": true,
+          "value": []
+        },
+        "after": {
+          "ok": true,
+          "value": [
+            2,
+            4,
+            6,
+            8
+          ]
+        }
+      },
+      "alternative": {
+        "original": "i == 2",
+        "replacement": "i <= 2",
+        "value": [
+          1,
+          2,
+          4,
+          6,
+          8
+        ],
+        "index": 8
+      }
+    },
+    "check": "exact",
+    "contrast": "confirmed"
+  }
+]

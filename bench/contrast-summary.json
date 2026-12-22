@@ -1,0 +1,18 @@
+{
+  "sha256": "04c86c1fac5f33818d9187cba278ed1dfc66cc259372dd8342126aa580fb7569",
+  "eligible": 104,
+  "candidates": 693,
+  "tasksWithOpportunity": 43,
+  "witnessed": 43,
+  "first": 16,
+  "firstPct": 15.38,
+  "uniformExpected": 14.079,
+  "uniformExpectedPct": 13.54,
+  "selected": 43,
+  "selectedPct": 41.35,
+  "selectedOnly": 27,
+  "firstOnly": 0,
+  "seedUnavailable": 22,
+  "referenceUnavailable": 0,
+  "mutantUnavailable": 1
+}
