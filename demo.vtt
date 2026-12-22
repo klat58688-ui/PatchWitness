@@ -1,0 +1,112 @@
+WEBVTT
+
+00:00:00.370 --> 00:00:02.270
+Two fixes pass the same tests.
+
+00:00:02.395 --> 00:00:05.809
+Only one gives a $51 order free shipping. Why?
+
+00:00:06.240 --> 00:00:08.545
+A pull request link is easy to copy.
+
+00:00:08.670 --> 00:00:12.166
+PatchWitness asks the candidate to show how the change works.
+
+00:00:12.607 --> 00:00:16.142
+With permission, choose a public change or paste two functions.
+
+00:00:16.267 --> 00:00:18.871
+Here’s a real rounding fix from es-toolkit.
+
+00:00:19.307 --> 00:00:20.736
+Let’s try a shipping bug.
+
+00:00:20.861 --> 00:00:24.809
+Customers expect free delivery on orders of $50 or more.
+
+00:00:25.240 --> 00:00:27.225
+Start at exactly $50.
+
+00:00:27.350 --> 00:00:31.447
+The candidate predicts a $5 fee before the fix, and zero after.
+
+00:00:31.572 --> 00:00:33.198
+Run both versions locally.
+
+00:00:33.640 --> 00:00:35.356
+Now try $49.
+
+00:00:35.481 --> 00:00:37.936
+Both versions should still charge $5.
+
+00:00:38.373 --> 00:00:41.379
+PatchWitness found another fix that passes both tests.
+
+00:00:41.504 --> 00:00:43.326
+What happens at $51?
+
+00:00:43.973 --> 00:00:46.641
+The intended fix covers $50 and above.
+
+00:00:46.766 --> 00:00:49.604
+The alternative checks for exactly $50.
+
+00:00:49.729 --> 00:00:52.610
+It overcharges this customer by $5.
+
+00:00:53.273 --> 00:00:55.281
+Ask which part they wrote and who helped.
+
+00:00:55.406 --> 00:00:58.692
+They can revise a prediction or choose a design discussion.
+
+00:00:58.817 --> 00:01:00.888
+There’s no timer or candidate score.
+
+00:01:01.307 --> 00:01:06.451
+For a public pull request, a voluntary signature can link this session to a listed key.
+
+00:01:06.576 --> 00:01:11.313
+That shows key possession. Identity and sole authorship remain open questions.
+
+00:01:11.740 --> 00:01:14.886
+Review any notes together and agree on a deletion date.
+
+00:01:15.011 --> 00:01:17.909
+With permission, export the tests without the source code.
+
+00:01:18.340 --> 00:01:21.626
+A teammate can rerun the predictions in a separate browser.
+
+00:01:21.751 --> 00:01:23.451
+The file carries no verdict.
+
+00:01:24.107 --> 00:01:27.350
+Open Evidence lab and repeat the benchmark offline.
+
+00:01:27.475 --> 00:01:33.215
+Of 1,004 labeled inputs, 1,002 matched both reference outputs.
+
+00:01:33.340 --> 00:01:34.677
+Two were inconclusive.
+
+00:01:35.107 --> 00:01:40.441
+Across 104 tasks, our follow-up separated two fixes 43 times.
+
+00:01:40.566 --> 00:01:43.383
+The first usable input did that 16 times.
+
+00:01:43.807 --> 00:01:45.328
+That measures code behavior.
+
+00:01:45.453 --> 00:01:48.255
+Error rates for real applicants remain unknown.
+
+00:01:48.673 --> 00:01:50.509
+No camera. No recording.
+
+00:01:50.634 --> 00:01:53.430
+Erase the session and leave the decision to people.
+
+00:01:53.873 --> 00:01:56.434
+Try PatchWitness with one change you know well.

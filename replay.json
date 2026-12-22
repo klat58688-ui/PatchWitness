@@ -1,0 +1,32 @@
+{
+  "schema": "patchwitness/1",
+  "source": {
+    "kind": "sample",
+    "id": "shipping"
+  },
+  "fn": "shippingFee",
+  "fingerprint": "208c529c8acb95ebcbcb97b3689aaf1f2a655593a9b31235e75653ec818166b6",
+  "predictions": [
+    {
+      "args": [
+        50
+      ],
+      "before": 5,
+      "after": 0
+    },
+    {
+      "args": [
+        49
+      ],
+      "before": 5,
+      "after": 5
+    },
+    {
+      "args": [
+        51
+      ],
+      "before": 0,
+      "after": 0
+    }
+  ]
+}

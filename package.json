@@ -1,0 +1,54 @@
+{
+  "name": "patchwitness",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Turn a pull request into a live, replayable work sample.",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "tsx --test tests/*.test.ts",
+    "bench": "tsx bench/run.ts",
+    "contrast": "tsx bench/contrast.ts",
+    "verify": "npm run check && npm test && npm run bench && npm run build",
+    "web": "node tests/web.mjs",
+    "video": "node tests/watch.mjs",
+    "followups": "node tests/followups.mjs",
+    "field": "tsx bench/field.ts",
+    "live": "tsx tests/live.ts",
+    "brand": "node scripts/brand.mjs"
+  },
+  "dependencies": {
+    "@babel/parser": "7.29.21",
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "@fontsource-variable/space-grotesk": "5.3.1",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@jitl/quickjs-singlefile-browser-release-sync": "0.32.0",
+    "diff": "9.0.0",
+    "lucide-react": "1.94.0",
+    "quickjs-emscripten-core": "0.32.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@babel/types": "7.29.20",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "axe-core": "4.14.1",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1",
+    "prettier": "3.10.3",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/klat58688-ui/PatchWitness"
+  },
+  "homepage": "https://klat58688-ui.github.io/PatchWitness/"
+}
