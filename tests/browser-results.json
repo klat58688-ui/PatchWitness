@@ -1,0 +1,501 @@
+{
+  "chromium": "151.0.7922.34",
+  "layouts": [
+    {
+      "width": 320,
+      "name": "landing",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "name": "setup",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "name": "paste",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "name": "interview",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "name": "bundled PR",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "name": "review",
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "name": "lab",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "name": "landing",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "name": "setup",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "name": "paste",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "name": "interview",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "name": "bundled PR",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "name": "review",
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "name": "lab",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "name": "landing",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "name": "setup",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "name": "paste",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "name": "interview",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "name": "partial review",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "name": "bundled PR",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "name": "review",
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "name": "lab",
+      "overflow": 0
+    },
+    {
+      "width": 540,
+      "name": "landing",
+      "overflow": 0
+    },
+    {
+      "width": 540,
+      "name": "setup",
+      "overflow": 0
+    },
+    {
+      "width": 540,
+      "name": "paste",
+      "overflow": 0
+    },
+    {
+      "width": 540,
+      "name": "interview",
+      "overflow": 0
+    },
+    {
+      "width": 540,
+      "name": "bundled PR",
+      "overflow": 0
+    },
+    {
+      "width": 540,
+      "name": "review",
+      "overflow": 0
+    },
+    {
+      "width": 540,
+      "name": "lab",
+      "overflow": 0
+    },
+    {
+      "width": 740,
+      "name": "landing",
+      "overflow": 0
+    },
+    {
+      "width": 740,
+      "name": "setup",
+      "overflow": 0
+    },
+    {
+      "width": 740,
+      "name": "paste",
+      "overflow": 0
+    },
+    {
+      "width": 740,
+      "name": "interview",
+      "overflow": 0
+    },
+    {
+      "width": 740,
+      "name": "bundled PR",
+      "overflow": 0
+    },
+    {
+      "width": 740,
+      "name": "review",
+      "overflow": 0
+    },
+    {
+      "width": 740,
+      "name": "lab",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "name": "landing",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "name": "setup",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "name": "paste",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "name": "interview",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "name": "bundled PR",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "name": "review",
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "name": "lab",
+      "overflow": 0
+    },
+    {
+      "width": 874,
+      "name": "landing",
+      "overflow": 0
+    },
+    {
+      "width": 874,
+      "name": "setup",
+      "overflow": 0
+    },
+    {
+      "width": 874,
+      "name": "paste",
+      "overflow": 0
+    },
+    {
+      "width": 874,
+      "name": "interview",
+      "overflow": 0
+    },
+    {
+      "width": 874,
+      "name": "bundled PR",
+      "overflow": 0
+    },
+    {
+      "width": 874,
+      "name": "review",
+      "overflow": 0
+    },
+    {
+      "width": 874,
+      "name": "lab",
+      "overflow": 0
+    },
+    {
+      "width": 900,
+      "name": "landing",
+      "overflow": 0
+    },
+    {
+      "width": 900,
+      "name": "setup",
+      "overflow": 0
+    },
+    {
+      "width": 900,
+      "name": "paste",
+      "overflow": 0
+    },
+    {
+      "width": 900,
+      "name": "interview",
+      "overflow": 0
+    },
+    {
+      "width": 900,
+      "name": "bundled PR",
+      "overflow": 0
+    },
+    {
+      "width": 900,
+      "name": "review",
+      "overflow": 0
+    },
+    {
+      "width": 900,
+      "name": "lab",
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "name": "landing",
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "name": "setup",
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "name": "paste",
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "name": "interview",
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "name": "bundled PR",
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "name": "review",
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "name": "lab",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "name": "landing",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "name": "setup",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "name": "paste",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "name": "interview",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "name": "bundled PR",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "name": "review",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "name": "lab",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "name": "landing",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "name": "setup",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "name": "paste",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "name": "interview",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "name": "bundled PR",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "name": "review",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "name": "lab",
+      "overflow": 0
+    },
+    {
+      "width": 1920,
+      "name": "landing",
+      "overflow": 0
+    },
+    {
+      "width": 1920,
+      "name": "setup",
+      "overflow": 0
+    },
+    {
+      "width": 1920,
+      "name": "paste",
+      "overflow": 0
+    },
+    {
+      "width": 1920,
+      "name": "interview",
+      "overflow": 0
+    },
+    {
+      "width": 1920,
+      "name": "bundled PR",
+      "overflow": 0
+    },
+    {
+      "width": 1920,
+      "name": "review",
+      "overflow": 0
+    },
+    {
+      "width": 1920,
+      "name": "lab",
+      "overflow": 0
+    }
+  ],
+  "accessibility": [
+    {
+      "label": "landing",
+      "problems": []
+    },
+    {
+      "label": "guide",
+      "problems": []
+    },
+    {
+      "label": "predictions",
+      "problems": []
+    },
+    {
+      "label": "revision",
+      "problems": []
+    },
+    {
+      "label": "alternate fix",
+      "problems": []
+    },
+    {
+      "label": "review",
+      "problems": []
+    },
+    {
+      "label": "file chooser",
+      "problems": []
+    },
+    {
+      "label": "second reviewer",
+      "problems": []
+    },
+    {
+      "label": "counterexample from same-pool comparison",
+      "problems": []
+    },
+    {
+      "label": "evidence lab",
+      "problems": []
+    },
+    {
+      "label": "additional file consent",
+      "problems": []
+    },
+    {
+      "label": "voluntary key result",
+      "problems": []
+    },
+    {
+      "label": "independent PR and helper replay",
+      "problems": []
+    },
+    {
+      "label": "mobile GitHub consent",
+      "problems": []
+    },
+    {
+      "label": "mobile partial review",
+      "problems": []
+    }
+  ],
+  "unexpectedRequests": [],
+  "errors": [],
+  "checks": [
+    "Local edits, fair correction, counterexample, consent reset, exports and erasure",
+    "Independent browser context, altered packet, eight self-checks, all 1,004 reference pairs and custom JSONL",
+    "Synthetic PR with opt-in helper, renewable prompt, OpenSSH, independent replay without key requests",
+    "12 viewport widths, pasted code, bundled pull request, guided replay and local review",
+    "85 layout checks and 15 automated accessibility scans"
+  ]
+}
