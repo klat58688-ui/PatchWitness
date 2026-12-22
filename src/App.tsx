@@ -226,4 +226,40 @@ function App() {
     </>
   )
 }
-createRoot(document.getElementById('root')!).render(<App />)
+// A browser extension can replace live DOM nodes. Keep the recovery view
+// independent of React and never include code, interview details or errors.
+const mount = document.getElementById('root')!
+function recover() {
+  cancelNetwork()
+  cancelJobs()
+  document.title = 'Restart the work sample · PatchWitness'
+  const panel = document.createElement('main')
+  panel.className = 'shell'
+  panel.style.cssText = 'max-width:38rem;margin:12vh auto;line-height:1.6'
+  const label = document.createElement('strong')
+  label.textContent = 'PatchWitness'
+  const heading = document.createElement('h1')
+  heading.textContent = 'This session stopped'
+  heading.tabIndex = -1
+  const message = document.createElement('p')
+  message.textContent =
+    'The page could not continue. If a translator or extension changed the page, try the original English version. You can also talk through the change together.'
+  const restart = document.createElement('button')
+  restart.className = 'btn primary'
+  restart.style.marginTop = '1.5rem'
+  restart.textContent = 'Start a new session'
+  restart.onclick = () => {
+    if (location.hash) {
+      try {
+        history.replaceState(null, '', location.href.split('#')[0])
+      } catch {
+        location.replace('#')
+      }
+    }
+    location.reload()
+  }
+  panel.append(label, heading, message, restart)
+  mount.replaceChildren(panel)
+  heading.focus()
+}
+createRoot(mount, { onUncaughtError: recover }).render(<App />)
